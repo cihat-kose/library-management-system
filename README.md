@@ -1,4 +1,4 @@
-# 📚 Library Management System
+# 📚 Library Management System (C#/.NET)
 
 ![C#](https://img.shields.io/badge/C%23-.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![App Type](https://img.shields.io/badge/App-Console-blue?style=for-the-badge)

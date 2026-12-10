@@ -8,8 +8,8 @@ A console-based library management system built with C#, featuring media catalog
 
 ## Related projects
 
-[`library-lending-cli`](https://github.com/cihat-kose/library-lending-cli) and
-[`library-loan-management`](https://github.com/cihat-kose/library-loan-management)
+[`library-lending-mysql-cli`](https://github.com/cihat-kose/library-lending-mysql-cli) and
+[`library-lending-sqlite-cli`](https://github.com/cihat-kose/library-lending-sqlite-cli)
 are separate Python applications focused on book lending with MySQL and SQLite,
 respectively. This C# project takes a different approach: it demonstrates
 object-oriented design, role-based users and multiple media types using

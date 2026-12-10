@@ -6,6 +6,16 @@
 
 A console-based library management system built with C#, featuring media catalog management, role-based access control, and loan lifecycle tracking through clean object-oriented design.
 
+## Related projects
+
+[`library-lending-cli`](https://github.com/cihat-kose/library-lending-cli) and
+[`library-loan-management`](https://github.com/cihat-kose/library-loan-management)
+are separate Python applications focused on book lending with MySQL and SQLite,
+respectively. This C# project takes a different approach: it demonstrates
+object-oriented design, role-based users and multiple media types using
+in-memory storage. These are independent portfolio projects, not components
+of one shared application.
+
 ## Features
 - Manage role-based users (`Member`, `Employee`) with distinct borrowing limits.
 - Maintain a media catalog with specialized item types:
